@@ -1,4 +1,4 @@
-<img src="assets/characters.svg" width="168" alt="Four little walking characters from Stroll">
+<img src="assets/basmah.svg" width="120" alt="Pixel-art Basmah waving a peace sign">
 
 # Hi, I'm Basmah 👩🏽‍💻
 
