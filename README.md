@@ -1,4 +1,4 @@
-# Hi, I'm Basmah 👋
+# Hi, I'm Basmah 👩🏽‍💻
 
 Product designer and visual storyteller in San Jose, doing a Master's in Experience Design at San José State University (2025–2027).
 
